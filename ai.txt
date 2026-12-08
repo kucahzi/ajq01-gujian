@@ -1,0 +1,40 @@
+ai.txt — 本项目所有 AI 提示词记录
+制作人：安嘉祺
+辅助工具：WorkBuddy
+主题：弘扬中国传统文化网站——中式传统古建筑科普（木构华章）
+
+【提示词 1｜整站需求】
+根据《Web前端期末考核.docx》要求，制作一个“弘扬中国传统文化”的中式传统古建筑科普网站，自拟子标题“木构华章”。站点包含首页 + 3 个子页面：首页、古建分类、榫卯工艺、图集欣赏。整体国风简约高级，宣纸米黄色背景，主色调朱砂红搭配鎏金赭黄，墨黑正文字体。顶部统一国风导航栏，细云纹、回纹中式装饰，无花哨元素。首页包含古风全屏 banner、古建简介、特色展示；古建分类页面为三列古风卡片布局；榫卯工艺页面为图文科普排版；图集欣赏页面为高清古建照片画廊。整体色调沉稳雅致、古典大气，高清网页界面，适合前端学生作业，干净整洁无水印无乱文字。不使用第三方前端框架，使用 HTML、CSS、JavaScript 原生技术实现，包含表格、列表、表单、音频、视频、动画、hover 交互效果。
+
+【提示词 2｜文件命名与站点结构】
+所有文件按先后顺序命名为 ajq01、ajq02、ajq03……；主页保留 index.html。建立站点根文件夹，包含 images、css、audio、js、video 等子文件夹；根目录中包含 ai.txt，存放所有提示词。
+
+【提示词 3｜首页 Banner 配图 ajq01.png】
+Ultra-wide cinematic photograph of a majestic Chinese ancient wooden temple hall at golden hour, vermilion columns, glazed roof tiles, intricate dougong bracket sets, soft morning mist, warm beige paper-like atmosphere, refined Chinese aesthetic, no people, no text, no watermark, high detail.
+
+【提示词 4｜故宫太和殿 ajq02.png】
+Photorealistic frontal view of the Hall of Supreme Harmony in the Forbidden City, Beijing, red walls, golden glazed roof, symmetrical composition, clear sky, warm natural light, elegant Chinese architecture photography, no people, no text, no watermark.
+
+【提示词 5｜应县木塔 ajq03.png】
+Photorealistic Yingxian Wooden Pagoda in Shanxi China, towering ancient timber structure, intricate eaves, warm sunset light, blue sky, low angle view, refined historical architecture photography, no people, no text, no watermark.
+
+【提示词 6｜赵州桥 ajq04.png】
+Photorealistic Zhaozhou Bridge ancient stone arch bridge in Hebei China, calm river reflection, willow trees, soft morning light, elegant composition, historical Chinese architecture photography, no people, no text, no watermark.
+
+【提示词 7｜榫卯特写 ajq05.png】
+Detailed close-up photograph of traditional Chinese mortise and tenon wooden joint, dark aged elm wood grain, precise interlocking carpentry, warm directional light, museum exhibit style, shallow depth of field, no people, no text, no watermark.
+
+【提示词 8｜斗拱细节 ajq06.png】
+Photorealistic detail of Chinese dougong bracket complex under a temple roof, layered wooden brackets, vermilion paint and faded gold, symmetrical pattern, warm sunlight, architectural photography, no people, no text, no watermark.
+
+【提示词 9｜苏州园林 ajq07.png】
+Photorealistic classical Chinese garden pavilion with curved roof and moon gate, reflection in still pond, bamboo and lotus, soft overcast light, refined Suzhou garden atmosphere, no people, no text, no watermark.
+
+【提示词 10｜悬空寺 ajq08.png】
+Photorealistic Hanging Temple of Datong Shanxi built on cliff face, ancient wooden structures, dramatic mountain backdrop, warm late afternoon light, elegant Chinese heritage photography, no people, no text, no watermark.
+
+【提示词 11｜演示视频脚本】
+制作一段 72 秒以内的项目演示视频，6 个场景依次展示：首页主题“一木一榫 千年营造”；古建分类“宫殿 / 楼阁 / 桥塔 / 园林”；榫卯工艺“不用一钉一铆的智慧”；图集欣赏“光影中的千年营造”；技术要点“HTML + CSS + JavaScript 原生实现”；结尾“制作人：安嘉祺｜辅助工具：WorkBuddy”。背景为国风古建图片缓慢推镜，配朱砂红与鎏金文字字幕，背景音乐柔和，视频压缩至 10MB 以内。
+
+【提示词 12｜交付与部署】
+在本地电脑打开的 Visual Studio Code 中操作项目，并连接到浏览器中已登录的 GitHub 账号，创建仓库、上传完整源代码与资源文件夹，开启 GitHub Pages，提交 GitHub 仓库链接和 GitHub Pages 链接。
